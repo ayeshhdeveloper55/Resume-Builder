@@ -1,19 +1,126 @@
 
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Resume Builder Web Application
 
-Currently, two official plugins are available:
+**FamHack Hackathon Project — 31 January 2026**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Project Overview
 
-## React Compiler
+This project was developed as part of the **FamHack Hackathon held on 31 January 2026**.
+The goal of this hackathon was to build a **real-world, problem-solving web application** using modern frontend technologies and cloud services.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Our team worked on a **Resume Builder Web Application** that allows users to create, manage, preview, and download professional resumes through a clean and user-friendly interface.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project
-# Resume-Builder
-09fbf42351174fa464b5aee0224cd280f337da66
+## 🎯 Objective
+
+To design and develop a **professional resume builder platform** that:
+
+* Helps users create resumes easily
+* Demonstrates modern frontend development skills
+* Implements secure user authentication
+* Follows clean code and responsive UI practices
+
+---
+
+## 🚀 Features
+
+### 🔐 User Authentication
+
+* Signup and Login using **Firebase Authentication**
+* Email & Password validation
+* Secure Logout functionality
+* Protected routes (Dashboard accessible only after login)
+
+---
+
+### 📝 Resume Management
+
+* Create resume with the following sections:
+
+  * Personal Information
+  * Profile Summary
+  * Education
+  * Work Experience
+  * Skills
+  * Projects / Certifications
+  * Languages
+  * Profile Image (optional)
+* Edit existing resumes
+* Delete resumes permanently
+* Dashboard displaying all resumes in **card/grid layout**
+* Resume preview page
+* Download resume as **PDF**
+
+---
+
+### 🎨 Templates & UI
+
+* Professional resume templates
+* Option to switch between templates
+* Fully responsive design (Mobile, Tablet, Desktop)
+
+---
+
+## 🛠️ Tech Stack
+
+* **React (Vite)**
+* **Tailwind CSS**
+* **Firebase Authentication**
+* JavaScript (ES6+)
+
+---
+
+## 📁 Project Structure
+
+* Clean and modular folder structure
+* Reusable components
+* Context API for authentication
+* Utility files for data handling
+* Separate Firebase configuration file
+
+---
+
+## 📚 What I Learned from This Hackathon
+
+During the FamHack Hackathon, I learned and practiced:
+
+* Setting up and using **React with Vite**
+* Creating a scalable **component-based architecture**
+* Implementing **Firebase Authentication**
+* Protecting routes using private routing
+* Managing application state efficiently
+* Building responsive UI using **Tailwind CSS**
+* Handling real-world Git & GitHub workflows
+* Resolving **merge conflicts**
+* Writing clean, readable, and maintainable code
+* Working under time constraints like a real development environment
+
+This hackathon significantly improved my confidence in building **production-level frontend applications**.
+
+---
+
+## 🏆 Hackathon Details
+
+* **Event:** FamHack Hackathon
+* **Date:** 31 January 2026
+* **Project Type:** Frontend Web Application
+* **Role:** Frontend Developer
+
+---
+
+## 👩‍💻 Author
+
+**Ayesha Asghar**
+Frontend Developer
+
+GitHub: [https://github.com/ayeshhdeveloper55](https://github.com/ayeshhdeveloper55)
+LinkedIn: [https://www.linkedin.com/in/ayesha-asghar-547480332](https://www.linkedin.com/in/ayesha-asghar-547480332)
+
+---
+
+## 📌 Final Note
+
+This project reflects my learning journey, problem-solving approach, and practical experience gained during the FamHack Hackathon.
+Future improvements may include additional templates, drag-and-drop sections, and shareable resume links.
